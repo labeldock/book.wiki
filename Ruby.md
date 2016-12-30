@@ -7,3 +7,6 @@
 ```
 chmod +x foo.rb
 ```
+
+### enumeration
+[link](https://github.com/labeldock/book/blob/master/ruby/enumeration.rb)
