@@ -5,6 +5,14 @@
 bin/rails generate scaffold Raw title:string time:time desc:text
 ```
 
+## 재귀 모델 만들기
+```
+class Model < ApplicationRecord
+  belongs_to :parent, class_name: 'Model', required: false
+  has_many :models, foreign_key: :parent_id
+end
+```
+
 ## DB 마이그래이션
 ```
 bin/rake db:migrate
