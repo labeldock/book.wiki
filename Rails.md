@@ -17,4 +17,8 @@ end
 ```
 bin/rake db:migrate
 bin/rake db:drop
+
+#rails 5
+rails db:migrate
+rails db:drop
 ```
