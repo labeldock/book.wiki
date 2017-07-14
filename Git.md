@@ -3,6 +3,7 @@
 ~/.gitconfig
 ```shell
 [alias]
+    a   = add
     aa  = add --all
     cm  = commit -m
     cam = commit -am
