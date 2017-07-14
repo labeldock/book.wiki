@@ -9,6 +9,7 @@
     aa  = git add --all
     c   = !git commit -m $1
     ca  = !git commit -am $1
+    am  = commit --amend
     u   = !git push $1
     r   = rebase
     d   = !git pull $1
