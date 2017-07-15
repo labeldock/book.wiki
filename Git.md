@@ -6,7 +6,7 @@
     s = status
     b = !git branch $1
     ss  = !git branch && git status
-    aa  = git add --all
+    aa  = add --all
     c   = !git commit -m $1
     ca  = !git commit -am $1
     u   = !git push $1
