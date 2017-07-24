@@ -13,14 +13,9 @@
     ai = add -p
     cc = commit -am
     cm = commit -m
-    g  = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
-    ga = !git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative --author=$1 && false &&
-    gg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative --remotes=*
-    gga= !git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative --remotes=* --author=$1 && false &&
-```
-## default user
-~/.gitconfig
-```shell
-    name = AHN HOJUNG
-    email = labeldock@me.com
-```
+    un = diff
+    in = diff --cached
+    g  = log --graph --pretty=format:'%C(white)%h%Creset -%C(bold red)%d%Creset %s %C(white bold)(%cr) %C(green)<%an>%Creset' --abbrev-commit --date=relative
+    ga = !git log --graph --pretty=format:'%C(white)%h%Creset -%C(bold red)%d%Creset %s %C(white bold)(%cr) %C(green)<%an>%Creset' --abbrev-commit --date=relative --author=$1 && false &&
+    gg = log --graph --pretty=format:'%C(white)%h%Creset -%C(bold red)%d%Creset %s %C(white bold)(%cr) %C(green)<%an>%Creset' --abbrev-commit --date=relative --remotes=*
+    gga= !git log --graph --pretty=format:'%C(white)%h%Creset -%C(bold red)%d%Creset %s %C(white bold)(%cr) %C(green)<%an>%Creset' --abbrev-commit --date=relative --remotes=* --author=$1 && false &&
