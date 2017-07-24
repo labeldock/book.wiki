@@ -3,7 +3,7 @@
 ~/.gitconfig
 ```shell
 [alias]
-di = status -sb
+    di = status -sb
     s = !git branch && git status
     n = !git branch $1 || git checkout -b
     b = branch
@@ -16,7 +16,9 @@ di = status -sb
     un = diff
     in = diff --cached
     g  = log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=iso
-    ga = !git log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=relative --author=$1 && false &&
-    gg = log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=relative --remotes=*
-    gga= !git log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=relative --remotes=* --author=$1 && false &&
+    gr = !git log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=iso --grep=$1 && false &&
+    ga = !git log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=iso --author=$1 && false &&
+    gg = log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=iso --remotes=*
+    gga= !git log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=iso --remotes=* --author=$1 && false &&
+    ggr= !git log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=iso --remotes=* --grep=$1 && false &&
 ```
