@@ -3,7 +3,7 @@
 ~/.gitconfig
 ```shell
 [alias]
-    di = status -sb
+    sb = status -sb
     s = !git branch && git status
     n = !git branch $1 || git checkout -b
     b = branch
@@ -11,7 +11,7 @@
     db = branch -d
     aa = add --all
     ai = add -p
-    cc = commit -am
+    acm = !git add --all && commit -am
     cm = commit -m
     un = diff
     in = diff --cached
