@@ -10,6 +10,7 @@ apt install nginx
 ## config path
 ```shell
 #osx
+/usr/local/etc/nginx/nginx.conf
 
 #centos7
 /etc/nginx/nginx.conf
