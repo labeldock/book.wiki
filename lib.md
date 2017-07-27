@@ -7,3 +7,4 @@ fzf
 ## 화면분할
 tmux
 ## brew cask
+brew cask install google-chrome
