@@ -11,6 +11,9 @@ apt install nginx
 ```shell
 #osx
 
+#centos7
+/etc/nginx/nginx.conf
+
 ```
 
 ## Proxy pass
