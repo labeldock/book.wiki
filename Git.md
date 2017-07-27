@@ -11,6 +11,16 @@ git config user.email "you@example.com"
 git config user.name "내 이름"
 ```
 
+## password helper
+참조 : https://stackoverflow.com/questions/5343068/is-there-a-way-to-skip-password-typing-when-using-https-on-github
+
+```shell
+# 무제한
+git config --global credential.helper cache
+
+# 시간제한
+git config --global credential.helper "cache --timeout=3600"
+```
 
 ## alias
 ~/.gitconfig
