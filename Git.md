@@ -41,6 +41,8 @@ git config --global credential.helper cache
     cm = commit -m
     un = diff
     in = diff --cached
+    undo = reset HEAD^
+    i = !git config --list | grep
     g  = log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=iso
     gr = !git log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=iso --grep=$1 && false &&
     ga = !git log --graph --pretty=format:'%C(dim)%h - %ad%C(reset)%C(bold red)%d%C(reset)%C(dim green) - %an<%ae>%n          %C(reset)%s%C(reset)' --abbrev-commit --date=iso --author=$1 && false &&
