@@ -1,3 +1,25 @@
+# package manager
+
+## (OSX) brew
+  - brew 설치 : https://brew.sh
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+## (Windows) chocolatey
+  - PowerShell 설치: https://github.com/PowerShell/PowerShell 
+  - chocho : https://chocolatey.org/install#install-with-cmdexe
+Power쉘을 관리자계정으로 실행
+```
+Set-ExecutionPolicy Bypass
+iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+```
+
+
+
+# packages
+
+
 ## git
 ```
 choco install git
