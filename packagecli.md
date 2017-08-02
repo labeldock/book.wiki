@@ -14,6 +14,10 @@ Power쉘을 관리자계정으로 실행
 Set-ExecutionPolicy Bypass
 iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
 ```
+추가
+```
+choco install chocolateygui 
+```
 
 
 
@@ -49,9 +53,24 @@ brew install nodejs
 choco install nodejs
 ```
 
-
 ## jdk8
 ```
 choco install jdk8
 brew cask install java
 ```
+
+## virtualbox 
+```
+choco install virtualbox 
+```
+
+## adobe reader
+```
+choco install adobereader 
+```
+
+## ruby
+```
+choco install ruby 
+```
+
