@@ -34,6 +34,7 @@ choco install googlechrome
 ## visual studio code
 ```
 choco install visualstudiocode 
+brew cask install visual-sutdio-code
 ```
 
 ## sourcetree
