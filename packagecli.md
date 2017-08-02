@@ -43,6 +43,13 @@ choco install sourcetree
 brew cask install sourcetree 
 ```
 
+## nodejs
+```
+brew install nodejs
+choco install nodejs
+```
+
+
 ## jdk8
 ```
 choco install jdk8
