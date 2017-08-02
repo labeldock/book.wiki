@@ -14,7 +14,7 @@ Power쉘을 관리자계정으로 실행
 Set-ExecutionPolicy Bypass
 iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
 ```
-추가
+GUI 툴
 ```
 choco install chocolateygui 
 ```
