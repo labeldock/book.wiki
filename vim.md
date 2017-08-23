@@ -68,6 +68,26 @@ Ctrl + u
 Ctrl + d
 ```
 
+# 찾기
+```
+" 줄
+:10
+
+" 문자 첫번째, 끝
+/word
+?word
+
+" 다음찾기, 역방향
+n
+N
+
+" 바꾸기, 찾고바꾸기, 케이스무시
+:%s/foo/bar
+:%s/foo/bar/c
+:%s/foo/bar/i
+```
+
+
 # window
 ```
 " 현재 파일을 두개의 수평창으로 나눔
@@ -166,4 +186,3 @@ endif
 filetype plugin indent on
 syntax enable
 ```
-
