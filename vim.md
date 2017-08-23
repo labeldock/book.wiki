@@ -171,25 +171,3 @@ Ctrl-n v
 " 커서 앞에서 시작
 Ctrl-n b 
 ```
-
-.vimrc
-```
-if &compatible
-  set nocompatible
-endif
-set runtimepath+={path to dein.vim directory}
-
-if dein#load_state({path to plugin base path directory})
-  call dein#begin({path to plugin base path directory})
-
-  call dein#add({path to dein.vim directory})
-  call dein#add('Shougo/neocomplete.vim')
-  ...
-
-  call dein#end()
-  call dein#save_state()
-endif
-
-filetype plugin indent on
-syntax enable
-```
