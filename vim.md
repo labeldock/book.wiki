@@ -47,4 +47,9 @@ Ctrl-w <
 Ctrl-w >
 
 Ctrl-w 10 > 
+
+" 크기를 균등하게 조정
+Ctrl-w =
+
+
 ```
