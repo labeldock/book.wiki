@@ -34,7 +34,41 @@ set hlsearch
 set autoread
 ```
 
-#window
+# 커서
+```
+" 몇 줄씩 앞뒤로 이동
+shift+]
+shift+[
+
+" 단어 첫글자로 이동하기, 화이트스페이스 단위
+w
+W
+
+" 백워드 방향으로 단어의 첫글자로, 화이트스페이스 단위
+b
+B
+
+" 문서의 맨앞, 맨끝
+gg
+G
+
+" 찾기 (n이나 N으로 다음/이전 찾기)
+/단어
+
+" 들여쓰기, 내어쓰기
+shift >>
+shift <<
+
+"
+
+" 다음 이전 페이지, 절반만큼만
+Ctrl + f
+Ctrl + b
+Ctrl + u
+Ctrl + d
+```
+
+# window
 ```
 " 현재 파일을 두개의 수평창으로 나눔
 ctrl+w s 
@@ -76,8 +110,10 @@ d
 ```
 
 #유틸
-
 ```
+" 이전 명령어를 다시 실행
+.
+
 " 되돌리기 ,되돌긴걸 되돌리기
 u
 ctrl-r
@@ -91,6 +127,43 @@ ctrl-r
 " 명령의 결과를 편집에 넣음
 :r !ls
 
+" 숫자를 증감
+Ctrl + A 
+Ctrl + X
 
+
+```
+
+
+vim-multiple-cursors
+```
+" 지우고 시작
+Ctrl-n c
+" 커서 끝에서 시작
+Ctrl-n v 
+" 커서 앞에서 시작
+Ctrl-n b 
+```
+
+.vimrc
+```
+if &compatible
+  set nocompatible
+endif
+set runtimepath+={path to dein.vim directory}
+
+if dein#load_state({path to plugin base path directory})
+  call dein#begin({path to plugin base path directory})
+
+  call dein#add({path to dein.vim directory})
+  call dein#add('Shougo/neocomplete.vim')
+  ...
+
+  call dein#end()
+  call dein#save_state()
+endif
+
+filetype plugin indent on
+syntax enable
 ```
 
