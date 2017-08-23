@@ -1,3 +1,4 @@
+#rc
 ~/.vimrc
 
 ```
@@ -31,4 +32,19 @@ set hlsearch
 
 " 작업 중인 파일 외부에서 변경됬을 경우 자동으로 불러옴
 set autoread
+```
+
+#window
+```
+" 윈도우 높이 조정 (resize)
+:resize 10
+:res +5
+
+" 윈도우 크기조정 상,하,좌,우
+Ctrl-w +
+Ctrl-w -
+Ctrl-w <
+Ctrl-w >
+
+Ctrl-w 10 > 
 ```
