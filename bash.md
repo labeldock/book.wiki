@@ -1,7 +1,7 @@
 # bash
 
 ## profile
-.bash_profile
+~/.bash_profile
 
 ## alias
 예제
