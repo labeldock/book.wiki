@@ -29,7 +29,6 @@ git config --global credential.helper cache
 ~/.gitconfig
 ```shell
 [alias]
-    sb = status -sb
     s = !git branch && git status
     ch = checkout
     aa = add --all
