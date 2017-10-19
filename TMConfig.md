@@ -13,4 +13,6 @@ softTabs = true
 ```
 include = "{$include,.*}"
 exclude = "{$exclude,.git,.DS_Store,.editorconfig}" 
+
+excludeInFolderSearch = "{$excludeInFolderSearch,$extraExcludes,log}" 
 ```
