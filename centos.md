@@ -1,3 +1,9 @@
+# 비밀번호 변경 
+```
+su
+passwd
+```
+
 # port 설정
 https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-centos-7
 
