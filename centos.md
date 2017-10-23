@@ -19,6 +19,12 @@ sudo firewall-cmd --reload
 ```
 
 # 미러
+## 미러 정보
+```
+yum repolist
+yum repoinfo
+```
+
 ## fastmirror 플러그인 비활성화
   - /etc/yum.repos.d/CentOS-Base.repo 의 mirrorlist 주석 baseurl 입력
   - /etc/yum/pluginconf.d/fastestmirror.conf 에서 enable=0 으로 변경하여 fastmirror를 비활성화 함
