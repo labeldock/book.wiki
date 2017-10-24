@@ -30,7 +30,8 @@ yum repoinfo
   - /etc/yum/pluginconf.d/fastestmirror.conf 에서 enable=0 으로 변경하여 fastmirror를 비활성화 함
 
 ## epel
-현재 뭔지 정확히는 모르겠지만 이게 있어야 nginx같은 패키지가 깔림
+Fedora Extra Packages for Enterprise Linux (EPEL) repository
+이게 있어야 nginx같은 패키지가 깔림
 ```
 yum install epel-release
 ```
