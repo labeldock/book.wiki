@@ -12,6 +12,7 @@ git config user.name "내 이름"
 ```
 
 ## athenticate cache
+암호를 매번 입력하는 번거로움으로 인해 authenticate 정보를 캐쉬 시킬 수 있다.
 참조 : https://stackoverflow.com/questions/5343068/is-there-a-way-to-skip-password-typing-when-using-https-on-github
 
 ```shell
@@ -23,6 +24,21 @@ git config credential.helper "cache --timeout=3600"
 
 # 글로벌 옵션
 git config --global credential.helper cache
+```
+
+## Command
+
+### 브런치 따기 / 지우기
+```sh
+git checkout -b feature/new
+git branch -d feature/new
+```
+
+### 리모트에 올리거나 내리기
+```sh
+# git push <remote> <branch>
+git push origin feature/new
+
 ```
 
 ## alias
