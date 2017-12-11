@@ -30,8 +30,12 @@ git config --global credential.helper cache
 
 ### 브런치 따기 / 지우기
 ```sh
-git checkout -b feature/new
+# 따기
+git branch feature/new
+# 지우기
 git branch -d feature/new
+# 따면서 브런치 바꾸기
+git checkout -b feature/new
 ```
 
 ### 리모트에 올리거나 내리기
