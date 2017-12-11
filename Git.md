@@ -12,7 +12,7 @@ git config user.name "내 이름"
 ```
 
 ## athenticate cache
-암호를 매번 입력하는 번거로움으로 인해 authenticate 정보를 캐쉬 시킬 수 있다.
+암호를 매번 입력하는 번거로움으로 인해 authenticate 정보를 캐쉬 시킬 수 있다.<br>
 참조 : https://stackoverflow.com/questions/5343068/is-there-a-way-to-skip-password-typing-when-using-https-on-github
 
 ```shell
