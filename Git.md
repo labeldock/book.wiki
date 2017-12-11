@@ -47,7 +47,7 @@ git push origin feature/new
 [alias]
     di = status -sb
     s = !git branch -a && git status
-    ss = !git branch -r && git status
+    ss = git status && !git branch -r
     ch = checkout
     aa = add --all
     ai = add -p
