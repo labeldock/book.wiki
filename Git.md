@@ -45,12 +45,13 @@ git push origin feature/new
 ~/.gitconfig
 ```shell
 [alias]
-    s = !git branch && git status
+    di = status -sb
+    s = !git branch -a && git status
+    ss = !git branch -r && git status
     ch = checkout
     aa = add --all
     ai = add -p
-    cm = commit -m
-    aacm = !git add --all && commit -am
+    cm = commit -mgit
     un = diff
     in = diff --cached
     undo = reset HEAD^
