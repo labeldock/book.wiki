@@ -1,5 +1,5 @@
 ## links
   - [Config Wiki](https://github.com/labeldock/config/wiki)
 ## content
-  - [[read]]
+  - [[readcode]]
   - [[Api-service]]
