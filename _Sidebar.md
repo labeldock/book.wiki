@@ -6,4 +6,5 @@
   - [[linux]]
   - [[git]]
   - [[docker]]
+  - [[javascript]]
   - [[commands]]
