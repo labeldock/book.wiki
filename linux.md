@@ -1,5 +1,8 @@
 # Unix/Linux 공통
 
+## Bash
+[Link to Config wiki](https://github.com/labeldock/config/wiki/bash)
+
 ## 시스템 정보 출력
 ```
 uname -a
