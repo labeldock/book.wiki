@@ -4,7 +4,7 @@
 ## alias
 예제
 ```
-alias fi='vim $(fzf)'
+alias v='vim $(fzf)'
 ```
 
 ## && 연산자
