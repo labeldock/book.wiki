@@ -5,6 +5,7 @@
   - [APIService](Api-service)
   - [[linux]]
   - [[git]]
+  - [[vim]]
   - [[docker]]
   - [[javascript]]
   - [[commands]]
