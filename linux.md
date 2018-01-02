@@ -42,6 +42,14 @@ sudo firewall-cmd --zone=public --add-port=3310/tcp --permanent
 sudo firewall-cmd --reload
 ```
 
+## yum
+```
+yum install tmux
+tum remove tmux
+yum list installed
+yum search 검색어
+```
+
 ## 미러
 
 ### epel
