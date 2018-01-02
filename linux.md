@@ -60,3 +60,19 @@ yum repoinfo
 ### fastmirror 플러그인 비활성화
   - /etc/yum.repos.d/CentOS-Base.repo 의 mirrorlist 주석 baseurl 입력
   - /etc/yum/pluginconf.d/fastestmirror.conf 에서 enable=0 으로 변경하여 fastmirror를 비활성화 함
+
+## rpm 사용법
+
+```sh
+### 설치
+rpm -ivh 패키지명
+
+### 설치확인
+rpm -qa | grep 패키지명
+
+### 제거
+rpm -ev 패키지명
+
+### 업그레이드
+rpm -Uvh 패키지명
+```
