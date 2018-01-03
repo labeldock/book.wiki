@@ -42,6 +42,11 @@ sudo firewall-cmd --zone=public --add-port=3310/tcp --permanent
 sudo firewall-cmd --reload
 ```
 
+## netstat나 ifconfig가 없을때
+```
+yum install net-tools
+```
+
 ## yum
 ```
 yum install tmux
