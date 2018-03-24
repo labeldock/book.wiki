@@ -1,6 +1,6 @@
 # simple guide
 
-## nginx (OSX)
+## nginx (OSX:brew)
 
 install
 ```
