@@ -1,12 +1,34 @@
-# 서버별 심플 가이드
+# simple guide
 
 ## nginx (OSX)
 
+install
 ```
-#설치
 brew install nginx
-```
-config path
+brew uninstall nginx
 ```
 
+command
 ```
+nginx -s start
+nginx -s reload
+nginx -s stop
+```
+
+config path
+```
+/usr/local/etc/nginx/nginx.conf
+```
+config
+```
+server {
+  listen       8080;
+  server_name  localhost;
+
+  location / {
+    root   html;
+    index  index.html index.htm;
+  }
+}
+```
+
