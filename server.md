@@ -8,6 +8,12 @@ brew install nginx
 brew uninstall nginx
 ```
 
+brew service
+```
+sudo brew services stop nginx
+sudo brew services start nginx
+```
+
 command
 ```
 nginx -s start
@@ -31,4 +37,3 @@ server {
   }
 }
 ```
-
