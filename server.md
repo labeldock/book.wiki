@@ -25,7 +25,7 @@ config path
 ```
 /usr/local/etc/nginx/nginx.conf
 ```
-config
+html server
 ```
 server {
   listen       8080;
