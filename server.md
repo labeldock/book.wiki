@@ -10,8 +10,8 @@ brew uninstall nginx
 
 brew service
 ```
-sudo brew services stop nginx
-sudo brew services start nginx
+brew services stop nginx
+brew services start nginx
 ```
 
 command
