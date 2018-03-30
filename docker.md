@@ -25,6 +25,11 @@ docker ps
 docker ps -a
 ```
 
+## 컨테이너 접속
+```
+docker exec imageid
+```
+
 
 
 ## 선지자 래시피
