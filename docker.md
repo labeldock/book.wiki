@@ -27,7 +27,7 @@ docker ps -a
 
 ## 컨테이너 접속
 ```
-docker exec imageid
+docker exec {{imageid}}
 ```
 
 
