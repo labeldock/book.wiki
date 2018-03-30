@@ -27,7 +27,11 @@ docker ps -a
 
 ## 컨테이너 접속
 ```
-docker exec -it {{imageid}}
+
+#exit : Ctrl + p + q
+docker start {{containerid}}
+docker attach {{containerid}}
+docker exec -it {{imageid}} su - ubuntu
 ```
 
 ## 기타 옵션
