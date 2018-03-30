@@ -30,6 +30,13 @@ docker ps -a
 docker exec -it {{imageid}}
 ```
 
+## 기타 옵션
+```
+# -d 데몬
+docker run -d
+# -p 포트
+docker run -p 80:80
+```
 
 
 ## 선지자 래시피
