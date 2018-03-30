@@ -41,6 +41,12 @@ docker commit -m "update" -a "labeldock" {{container_id}} labeldock/node:1.0
 docker push labeldock/node:1.0
 ```
 
+## 이미지 및 컨테이너 삭제
+```
+docker rmi Image
+docker rm ID_or_Name
+```
+
 ## 기타 옵션
 ```
 # -d 데몬
