@@ -14,6 +14,17 @@ docker ps
 docker ps -a
 ```
 
+## 이미지 받기
+```
+docker pull ubuntu:14.04
+docker images
+```
+
+## 이미지 수정
+```
+docker run -it ubuntu:14.04
+```
+
 ## 컨테이너 생성
 ```
 docker run -it image_name
