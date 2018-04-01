@@ -37,7 +37,7 @@ docker exec -it {{imageid}} su - ubuntu
 
 ## 컨테이너로 변경 및 올리기
 ```
-docker commit -m "update" -a "labeldock" {{container_id}} labeldock/node:1.0
+docker commit -m "customized" -a "labeldock" {{container_id}} labeldock/node:1.0
 docker push labeldock/node:1.0
 ```
 
