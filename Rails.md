@@ -33,6 +33,9 @@ bin/rails generate scaffold Raw title:string time:time desc:text
 - :scale - Specifies the scale for the :decimal and :numeric columns
 - :comment - Specifies the comment for the column
 
+## JSON체크 옵션 만들기
+[https://gist.github.com/joost/7ee5fbcc40e377369351](https://gist.github.com/joost)
+
 ## 재귀 모델 만들기
 ```ruby
 class Model < ApplicationRecord
