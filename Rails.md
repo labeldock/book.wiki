@@ -5,6 +5,22 @@
 bin/rails generate scaffold Raw title:string time:time desc:text
 ```
 
+## 모델타입
+- :primary_key
+- :string
+- :text
+- :integer
+- :numeric
+- :date
+- :datetime
+- :time
+- :binary
+- :boolean
+- :float 
+- :bigint
+- :decimal
+
+
 ## 재귀 모델 만들기
 ```ruby
 class Model < ApplicationRecord
