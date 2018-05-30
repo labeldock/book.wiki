@@ -1,3 +1,8 @@
+## ENV
+```
+rails server -e production -p 4000
+```
+
 ## Scaffold 만들기
 
   - 덮어씌우기 옵션은  --force 를 붙이면 됨
