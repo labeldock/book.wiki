@@ -20,6 +20,13 @@ bin/rails generate scaffold Raw title:string time:time desc:text
 - :bigint
 - :decimal
 
+## 모델 옵션
+- :limit - Requests a maximum column length
+- :default - The column's default value. Use nil for NULL
+- :null - Allows or disallows
+- :precision - Specifies the precision for the :decimal and :numeric columns
+- :scale - Specifies the scale for the :decimal and :numeric columns
+- :comment - Specifies the comment for the column
 
 ## 재귀 모델 만들기
 ```ruby
