@@ -3,6 +3,9 @@
 - brew cask install virtualbox
 - brew cask install vagrant
 
+### 컴플리션
+- brew install vagrant-completion
+
 ### OSX 메뉴바 설치
 확인되지 않은 개발자로 뜨니 /Applications/Vagrant Manager.app 을 우측 클릭으로 실행해야함.
 - brew cask install vagrant-manager
