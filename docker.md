@@ -60,3 +60,12 @@ docker run -p 80:80
 ```
 command : "if [-f /build/src]; middleman ; else [] middleman init && middleman"
 ```
+
+
+## 스웜
+
+### 스웜 메니져
+스웜 메니져가 되고 다음 명령어를 친 후 다른 스웜들의 조인 명령을 알려줌
+```
+docker swarm init --advertise-addr [ ip ]
+```
