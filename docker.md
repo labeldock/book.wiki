@@ -64,8 +64,13 @@ command : "if [-f /build/src]; middleman ; else [] middleman init && middleman"
 
 ## 스웜
 
-### 스웜 메니져
-스웜 메니져가 되고 다음 명령어를 친 후 다른 스웜들의 조인 명령을 알려줌
+### 스웜 초기화 / 가입
+스웜 메니져가 될 호스트로 접속 다음 명령어를 입력함. 이후 다른 스웜들이 스웜에 조인 가능한 명령어를 알려줌.
 ```
 docker swarm init --advertise-addr [ ip ]
+```
+### 스웜 상태 확인
+스웜 메니져에 접속후 다음 을 치면 나옴
+```
+docker node ls
 ```
