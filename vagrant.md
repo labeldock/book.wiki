@@ -5,3 +5,9 @@
 
 ### OSX 메뉴바 설치
 - brew cask install vagrant-manager
+
+## 플러그인
+
+### vagrant-hostsupdater
+etc/hosts 파일을 업데이트 하나봄
+- vagrant plugin install vagrant-hostsupdater
