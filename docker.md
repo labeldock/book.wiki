@@ -89,3 +89,14 @@ docker service ps [name]
 # 업데이트
 docker service update --image labeldock/circleci-node:2 [name]
 ```
+
+### 백엔드 오버레이 네트워크
+```
+# 만들기
+docker network create --attachable --driver overlay [name]
+
+# 확인
+docker network ls
+(driver가 overlay인 name)
+
+```
