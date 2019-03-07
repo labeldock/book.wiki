@@ -74,3 +74,18 @@ docker swarm init --advertise-addr [ ip ]
 ```
 docker node ls
 ```
+
+### 스웜 서비스 생성/ 업데이트
+```
+# 서비스생성
+docker service create --name [name] -p 4567:4567 labeldock/circleci-node:1
+
+# 스케일 수정 (노드의 갯수와 상관없음)
+docker service scale [name]=5
+
+# 상태확인
+docker service ps [name]
+
+# 업데이트
+docker service update --image labeldock/circleci-node:2 [name]
+```
