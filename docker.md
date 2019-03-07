@@ -80,6 +80,7 @@ docker node ls
 # 서비스생성
 docker service create --name [name] -p 4567:4567 labeldock/circleci-node:1
 
+# 노드제한 --constraint 'node.role == manager'
 # 백엔드오버레이옵션 --network=[name]
 # scale --replicas 3
 # ENV -e KEY=VALUE
