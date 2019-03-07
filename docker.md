@@ -112,3 +112,11 @@ docker network ls
 (driver가 overlay인 name)
 
 ```
+
+
+### 메니져 노드에 portainer 설치
+```
+docker service create --name portainer --constraint 'node.role == manager' --mount "type=bind,source=/var/run/docker.sock,target=/var/run/docker.sock" portainer/portainer
+```
+
+
