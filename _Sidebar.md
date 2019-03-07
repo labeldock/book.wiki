@@ -7,6 +7,7 @@
   - [[git]]
   - [[vim]]
   - [[docker]]
+  - [[vagrant]]
   - [[javascript]]
   - [[commands]]
   - [[npm]]
