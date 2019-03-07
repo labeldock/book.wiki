@@ -80,6 +80,11 @@ docker node ls
 # 서비스생성
 docker service create --name [name] -p 4567:4567 labeldock/circleci-node:1
 
+# 백엔드오버레이옵션 --network=[name]
+# scale --replicas 3
+# ENV -e KEY=VALUE
+
+
 # 스케일 수정 (노드의 갯수와 상관없음)
 docker service scale [name]=5
 
