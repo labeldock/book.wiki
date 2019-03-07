@@ -89,6 +89,12 @@ docker service create --name [name] -p 4567:4567 labeldock/circleci-node:1
 # 스케일 수정 (노드의 갯수와 상관없음)
 docker service scale [name]=5
 
+# 서비스 비활성
+docker service scale [name]=0
+
+# 서비스 삭제
+docker service rm [name]
+
 # 상태확인
 docker service ps [name]
 
