@@ -116,7 +116,7 @@ docker network ls
 
 ### 메니져 노드에 portainer 설치
 ```
-docker service create --name portainer --constraint 'node.role == manager' --mount "type=bind,source=/var/run/docker.sock,target=/var/run/docker.sock" portainer/portainer
+docker service create --name portainer -p 9000:9000 --constraint 'node.role == manager' --mount "type=bind,source=/var/run/docker.sock,target=/var/run/docker.sock" portainer/portainer
 ```
 
 
