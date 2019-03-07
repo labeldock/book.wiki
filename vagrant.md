@@ -12,3 +12,13 @@
 ### vagrant-hostsupdater
 etc/hosts 파일을 업데이트 하나봄
 - vagrant plugin install vagrant-hostsupdater
+
+
+## 명령
+```
+# vm 상태
+vagrant status
+
+# vm 삭제
+vagrant delete [name]
+```
