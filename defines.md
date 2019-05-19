@@ -33,7 +33,7 @@ Infrastructure as a Service
 
 ### PaaS
 Platform as a Service
-플렛폼 제공자가 서비스 운영에 필요한 미들웨어 집합을 제공. 사용자가 어플리케이션 시스템 구축에 드는 비용을 절감 할 수 있음.
+플렛폼 제공자가 서비스 운영에 필요한 미들웨어 집합을 제공. 사용자가 시스템 구축에 드는 비용을 절감 할 수 있음.
 
 ### SasS
 Software as a Service
