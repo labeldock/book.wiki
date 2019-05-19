@@ -29,7 +29,7 @@ template태그의 content속성에도 DocumentFragment를 가지고 있음.
 
 ### IaaS
 Infrastructure as a Service
-서버를 운영하는 자원만 제공
+서버를 운영하는 물리 자원만 제공
 
 ### PaaS
 Platform as a Service
