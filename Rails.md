@@ -53,3 +53,8 @@ bin/rake db:drop
 rails db:migrate
 rails db:drop
 ```
+
+## gem restore
+```
+gem pristine --all
+```
