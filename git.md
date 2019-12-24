@@ -15,5 +15,8 @@ git push origin feature/new
 
 ```
 
+### 포크 받아서 작업
+https://miiingo.tistory.com/202
+
 # Config
 [GIT Config](https://github.com/labeldock/config/wiki/gitconfig)
