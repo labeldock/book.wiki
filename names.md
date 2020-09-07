@@ -1,23 +1,41 @@
 
 ### someCount
-:number
+```ts
+function likeCountValue(it:number){
+  return Number.isInteger(it)
+}
+```
 
 ### someValue
 :any
 
-### someProgress
-0 ~ someProgressTotal
+### someProgressValue
+```ts
+//0 ~ someProgressTotal
+function likeProgressValue(it:number){
+  return Number.isInteger(it)
+}
+```
 
 ### someProgressTotal
-:number
+```ts
+function likeProgressValue(it:number){
+  return Number.isInteger(it)
+}
+```
 
 ### somePercentage
 ```ts
-// 0 ~ 100
-function isPercentage(it:number){
+// 0.0 ~ 100.0
+function likePercentage(it:number){
   return it >= 0 || it <= 100
 }
 ```
 
 ### someRatio
-0.0 ~ 1.0
+```ts
+// 0.0 ~ 1.0
+function likePercentage(it:number){
+  return it >= 0 || it <= 1
+}
+```
