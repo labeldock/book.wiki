@@ -40,19 +40,20 @@ su - [username]
 ## 유저에게 권한을 부여
 루트로 시작
 ```
-chmod 640 /etc/sudoers
-```
-```
-root    ALL=(ALL)       ALL                 (98번째줄 부근)
-test1   ALL=(ALL)       ALL
-test2   ALL=(ALL)       NOPASSWD: ALL
-test3   ALL/usr/sbin/useradd
-test4   ALL/bin/find
+chmod 640 /etc/sudoers && vim /etc/sudoers && chmod 440 /etc/sudoers
 
-# test1 계정에는 모든 root 권한을 부여 (최초 비밀번호 물어봄)
-# test2 계정에는 모든 root 권한을 부여 (최초 비밀번호 안물어봄)
-# test3 계정에는 useradd 명령어에 한해서만 root 권한 부여
-# test4 계정에는 find 명령어에 한해서만 root 권한 부여
+```
+```
+root	 ALL=(ALL)	 ALL
+username1	 ALL=(ALL)	 ALL
+username2	 ALL=(ALL)	 NOPASSWD:	 ALL
+username3	 ALL/usr/sbin/useradd
+username4	 ALL/bin/find
+
+# username1 계정에는 모든 root 권한을 부여 (최초 비밀번호 물어봄)
+# username2 계정에는 모든 root 권한을 부여 (최초 비밀번호 안물어봄)
+# username3 계정에는 useradd 명령어에 한해서만 root 권한 부여
+# username4 계정에는 find 명령어에 한해서만 root 권한 부여
 ```
 
 
