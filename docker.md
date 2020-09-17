@@ -1,4 +1,10 @@
 # 
+## centos
+```
+systemctl enable --now docker # 서비스 실행
+systemctl is-active docker #서비스 실행 상태 확인
+systemctl is-enabled docker #부팅 활성화 확인
+```
 
 ## 이미지 확인
 ```
