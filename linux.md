@@ -44,12 +44,15 @@ chmod 640 /etc/sudoers && vim /etc/sudoers && chmod 440 /etc/sudoers
 
 ```
 ```
+Defaults targetpw
+
 root	 ALL=(ALL)	 ALL
 username1	 ALL=(ALL)	 ALL
-username2	 ALL=(ALL)	 NOPASSWD:	 ALL
+username2	 ALL=(ALL)	 NOPASSWD:ALL
 username3	 ALL/usr/sbin/useradd
 username4	 ALL/bin/find
 
+# targetpw 암호를 물어볼때 사용자의 암호가 유효하게 한다. 
 # username1 계정에는 모든 root 권한을 부여 (최초 비밀번호 물어봄)
 # username2 계정에는 모든 root 권한을 부여 (최초 비밀번호 안물어봄)
 # username3 계정에는 useradd 명령어에 한해서만 root 권한 부여
