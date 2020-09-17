@@ -28,6 +28,47 @@ su
 passwd
 ```
 
+## 유저추가
+```
+# -m 폴더 같이 생성 -g 그룹
+useradd -m [username] #-g [groupname]
+passwd {username}
+userdel -r {username} # 폴더까지 지움
+su - [username]
+```
+
+## 유저에게 권한을 부여
+루트로 시작
+```
+chmod 640 /etc/sudoers
+```
+```
+root    ALL=(ALL)       ALL                 (98번째줄 부근)
+test1   ALL=(ALL)       ALL
+test2   ALL=(ALL)       NOPASSWD: ALL
+test3   ALL/usr/sbin/useradd
+test4   ALL/bin/find
+
+# test1 계정에는 모든 root 권한을 부여 (최초 비밀번호 물어봄)
+# test2 계정에는 모든 root 권한을 부여 (최초 비밀번호 안물어봄)
+# test3 계정에는 useradd 명령어에 한해서만 root 권한 부여
+# test4 계정에는 find 명령어에 한해서만 root 권한 부여
+```
+
+
+
+## 그룹
+```
+groups #그룹보기
+cat /etc/group #그룹보기
+
+groupadd {groupname}
+groupdel {groupname}
+gpasswd [groupname] # 패스워드 생성
+gpasswd -r [groupname] # 패스워드 삭제
+gpasswd -a [username] [groupname] # 패스워드 삭제
+```
+
 ## port 설정
 https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-centos-7
 
