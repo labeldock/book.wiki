@@ -70,7 +70,8 @@ groupadd {groupname}
 groupdel {groupname}
 gpasswd [groupname] # 패스워드 생성
 gpasswd -r [groupname] # 패스워드 삭제
-gpasswd -a [username] [groupname] # 패스워드 삭제
+gpasswd -a [username] [groupname] # 유저를 그룹에 편입
+gpasswd -d [username] [groupname] # 유저를 그룹에 제거
 ```
 
 ## port 설정
