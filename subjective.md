@@ -140,6 +140,45 @@ VNODE 정의를 통해 DOM을 비교하여 수정을 할지 파괴를 할지 새
 - 자식의 엘리먼트 갯수가 변경된다면 자식 엘리먼트는 모두 새로 재구축 할 것입니다.
   - 개발자가 key prop을 통해 렌더링시 어떤 엘리먼트를 변경되지 않아야 할지 표시해 줄 수있다.
 
+
+#### React lifecycle
+
+##### constructor
+
+- 메서드를 바인딩
+- state를 직접 초기화하는 작업 (this.state = {}) (X:this.setState())
+- 위의 작업이 없다면 존재하지 않아도됨.
+
+#### getDerivedStateFromProps
+- render 호출전 시작
+- state를 갱신하기 위한 객체를 반환
+- props에 state가 의존하는 아주 드문 일을 위해 존재 (스크롤위치나 데이터 변경)
+
+
+#### shouldComponentUpdate(nextProps, nextState)
+- props, state 업데이트 되었을때 렌더링 전에 호출됨
+- 성능 최적화를 위해 있음 (모니터링, 성능을 위한 수작업 제어(권장되지 않음))
+- 업데이트 이후 렌더링 방지가 가능함 (false를 리턴하여)
+
+
+#### getSnapshotBeforeUpdate(prevProps, prevState)
+- 일반적인 사용할 예는 거의 없음
+- ref에 접근하여 돔 조작이 필요할때
+
+
+#### componentDidMount(), componentDidUpdate(prevProps, prevState, snapshot)
+- 컴포넌트가 DOM 트리에 마운트된 직후 한번 호출
+- 외부에서 데이터를 불러와야 한다면 여기서 호출
+- 바로 setState를 호출 할 수 있음. 추가 렌더링이 발생하지만 사용자는 중간과정을 볼수 없음. (성능 문제가 있을수 있으니 주의가 필요)
+
+#### getDerivedStateFromError, componentDidCatch
+- 컴포넌트 에러 처리
+- 에러 처리는 제어흐름을 조작하는데 쓰지 않고 화면을 복구하는데 쓰이는것을 권장한다.
+
+#### componentWillUnmount
+- 컴포넌트 마운트가 해제되어 제거되기 직전 호출
+- 타이머 제거, 네트워크 취소등의 구독 해제를 수행한다.
+
 ## WEB
 
 ### html 렌더과정
