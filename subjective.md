@@ -160,9 +160,8 @@ VNODE 정의를 통해 DOM을 비교하여 수정을 할지 파괴를 할지 새
 
 ##### constructor
 
-- 메서드를 바인딩
-- state를 직접 초기화하는 작업 (this.state = {}) (X:this.setState())
-- 위의 작업이 없다면 존재하지 않아도됨.
+- 메서드와 state를 직접 초기화하는 구간 (this.state = {}) (X:this.setState())
+- 위의 작업이 없다면 존재하지 않아도 됨.
 
 #### getDerivedStateFromProps
 - render 호출전 시작
