@@ -1,6 +1,8 @@
 ### SSL 만들기
 ```
-cd..
+cd ~
+openssl genrsa > privkey.pem
+openssl req -new -x509 -key privkey.pem > fullchain.pem
 ```
 
 ### Z-WAVE 네트워크키 랜덤 생성
