@@ -1,8 +1,8 @@
 ### SSL 만들기
+뜻을 아직 모름 우선 동작은 됨
 ```
 cd ~/ssl
-openssl genrsa > privkey.pem
-openssl req -new -x509 -key privkey.pem > fullchain.pem
+openssl req -sha256 -newkey rsa:4096 -passout pass:hassio -nodes -keyout privkey.pem -x509 -days 730 -out fullchain.pem
 ```
 
 ### Z-WAVE 네트워크키 랜덤 생성
