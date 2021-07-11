@@ -6,7 +6,7 @@ docker run \
   --hostname localhost \
   --env GITLAB_OMNIBUS_CONFIG="gitlab_rails['lfs_enabled'] = true; gitlab_rails['gitlab_shell_ssh_port'] = 222" \
   --publish 443:443 --publish 222:222 --publish 80:80 \
-  --memory 3000m
+  --memory 3000m \
   --privileged \
   --name gitlab \
   --volume ~/gitlab/config:/etc/gitlab:Z \
