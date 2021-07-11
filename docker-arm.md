@@ -55,7 +55,7 @@ sudo \
 gitlab-runner register -n \
 --url http://192.168.1.234 \
 --registration-token e_we3zKmhUXyC3fmdfJT \
---description gitlab-runner \
+--description runner-alias \
 --executor docker \
 --docker-image docker:latest \
 --docker-volumes /var/run/docker.sock:/var/run/docker.sock
