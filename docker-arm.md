@@ -61,3 +61,18 @@ gitlab-runner register -n \
 --docker-image docker:latest \
 --docker-volumes /var/run/docker.sock:/var/run/docker.sock
 ```
+
+### runner 실행 후 이상 조치
+```sh
+gitlab-rails console
+
+```
+```ruby
+Ci::Variable.all.find_each do |entry|
+  begin
+     entry.value; nil
+  rescue OpenSSL::Cipher::CipherError
+     puts "Invalid CI variable #{entry.id}"
+  end
+end
+```
