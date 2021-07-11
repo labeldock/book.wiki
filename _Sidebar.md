@@ -9,6 +9,7 @@
   - [[git]]
   - [[vim]]
   - [[docker]]
+  - [[docker-arm]]
   - [[vagrant]]
   - [[javascript]]
   - [[commands]]
