@@ -25,5 +25,5 @@ sudo docker run \
   --volume ~/gitlab/config:/etc/gitlab:Z \
   --volume ~/gitlab/logs:/var/log/gitlab:Z \
   --volume ~/gitlab/data:/var/opt/gitlab:Z \
-  gitlab/gitlab-ee:latest
+  gitlab/gitlab-ce:latest
 ```
