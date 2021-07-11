@@ -50,6 +50,13 @@ docker run -d --name gitlab-runner --restart always \
      gitlab/gitlab-runner:latest
 ```
 
+러너 사용자 등록??? 라즈베리파이 기준
+```
+sudo gitlab-runner install --user=pi --working-directory=/home/pi
+sudo gitlab-runner start
+
+```
+
 러너등록 (라즈베리파이인경우 sudo까지)
 ```
 sudo \
