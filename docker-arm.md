@@ -48,3 +48,14 @@ docker run -d --name gitlab-runner --restart always \
      -v /var/run/docker.sock:/var/run/docker.sock \
      gitlab/gitlab-runner:latest
 ```
+
+러너등록
+```
+gitlab-runner register -n \
+--url http://192.168.1.234 \
+--registration-token e_we3zKmhUXyC3fmdfJT\
+--description gitlab-runner \
+--executor docker \
+--docker-image docker:latest \
+--docker-volumes /var/run/docker.sock:/var/run/docker.sock
+```
