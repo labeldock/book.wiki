@@ -1,7 +1,7 @@
 ### docker profile
 https://hub.docker.com/u/arm64v8/
 
-### docker gitlab
+### docker gitlab (M1)
 - Docker desktop 의 전체 메모리 크기를 확인해야 합니다. (기본값 2gb)
 - 이 이미지는 3000M 이상 메모리가 있어야 쾌적한 속도가 납니다.
 - 100인 이상 사용시엔 4096M 이상이 좋습니다.
