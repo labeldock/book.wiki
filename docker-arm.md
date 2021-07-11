@@ -7,6 +7,12 @@ https://hub.docker.com/u/arm64v8/
 - 100인 이상 사용시엔 4096M 이상이 좋습니다.
 
 #### 도커 컨테이너 생성
+볼륨컨테이너 생성
+```
+docker volume create gitlab-config
+docker volume create gitlab-data
+```
+
 ```
 docker run \
   --detach \
@@ -16,9 +22,9 @@ docker run \
   --memory 3000M \
   --privileged \
   --name gitlab \
-  --volume ~/gitlab/config:/etc/gitlab:Z \
+  --volume gitlab-config:/etc/gitlab:Z \
+  --volume gitlab-data:/var/opt/gitlab:Z \
   --volume ~/gitlab/logs:/var/log/gitlab:Z \
-  --volume ~/gitlab/data:/var/opt/gitlab:Z \
   yrzr/gitlab-ce-arm64v8:latest
 
   # --restart always \
@@ -36,11 +42,24 @@ user.save!
 
 ### gitlab-runner (M1)
 
+볼륨 컨테이너 생성
+
+```
+docker volume create gitlab-runner-config
+```
+
+컨테이너 생성
 ```
 docker run -d --name gitlab-runner --restart always \
-     -v gitlab-runner/config:/etc/gitlab-runner \
-     -v /var/run/docker.sock:/var/run/docker.sock \
-     gitlab/gitlab-runner:latest
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v gitlab-runner-config:/etc/gitlab-runner \
+    gitlab/gitlab-runner:latest
+```
+
+컨테이너 접속
+```
+docker exec -it gitlab-runner /bin/bash
+gitlab-runner register
 ```
 
 
