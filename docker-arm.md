@@ -34,15 +34,8 @@ user.send_only_admin_changed_your_password_notification!
 user.save!
 ```
 
+### gitlab-runner (M1)
 
-### gitlab-runner
-apt로 설치 방법
-```
-sudo apt install gitlab-runner
-```
-
-
-Untested
 ```
 docker run -d --name gitlab-runner --restart always \
      -v gitlab-runner/config:/etc/gitlab-runner \
@@ -50,7 +43,15 @@ docker run -d --name gitlab-runner --restart always \
      gitlab/gitlab-runner:latest
 ```
 
-러너 사용자 등록??? 라즈베리파이 기준
+
+### gitlab-runner (라즈베리파이)
+apt로 설치 방법
+```
+sudo apt install gitlab-runner
+```
+
+
+러너 사용자 등록
 ```
 sudo gitlab-runner install --user=pi --working-directory=/home/pi
 sudo gitlab-runner start
