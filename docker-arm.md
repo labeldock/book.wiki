@@ -8,8 +8,8 @@ sudo docker run \
   --publish 443:443 --publish 80:80 --publish 222:222 \
   --privileged \
   --name gitlab-ce \
-  --volume $GITLAB_HOME/config:~/gitlab/etc/gitlab:Z \
-  --volume $GITLAB_HOME/logs:~/gitlab/var/log/gitlab:Z \
-  --volume $GITLAB_HOME/data:~/gitlab/var/opt/gitlab:Z \
+  --volume ~/gitlab/config:/etc/gitlab:Z \
+  --volume ~/gitlab/logs:/var/log/gitlab:Z \
+  --volume ~/gitlab/data:/var/opt/gitlab:Z \
   yrzr/gitlab-ce-arm64v8:latest
 ```
