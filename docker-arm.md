@@ -1,5 +1,7 @@
 ### docker gitlab
-untested
+- Docker desktop 의 전체 메모리 크기를 확인해야 합니다. (기본값 2gb)
+- 이 이미지는 3gb 이상 메모리가 있어야 사용 가능한 속도가 납니다.
+#### 도커 컨테이너 생성
 ```
 docker run \
   --detach \
@@ -15,4 +17,13 @@ docker run \
   yrzr/gitlab-ce-arm64v8:latest
 
   # --restart always \
+```
+#### admin 설정
+```
+gitlab-rails console
+user = User.find_by_username 'root'
+user.password = 'mypassword'
+user.password_confirmation = 'mypassword'
+user.send_only_admin_changed_your_password_notification!
+user.save!
 ```
