@@ -49,11 +49,12 @@ docker run -d --name gitlab-runner --restart always \
      gitlab/gitlab-runner:latest
 ```
 
-러너등록
+러너등록 (라즈베리파이인경우 sudo까지)
 ```
+sudo \
 gitlab-runner register -n \
 --url http://192.168.1.234 \
---registration-token e_we3zKmhUXyC3fmdfJT\
+--registration-token e_we3zKmhUXyC3fmdfJT \
 --description gitlab-runner \
 --executor docker \
 --docker-image docker:latest \
