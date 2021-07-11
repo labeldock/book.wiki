@@ -3,7 +3,8 @@ https://hub.docker.com/u/arm64v8/
 
 ### docker gitlab
 - Docker desktop 의 전체 메모리 크기를 확인해야 합니다. (기본값 2gb)
-- 이 이미지는 3gb 이상 메모리가 있어야 사용 가능한 속도가 납니다.
+- 이 이미지는 3000M 이상 메모리가 있어야 쾌적한 속도가 납니다.
+- 100인 이상 사용시엔 4096M 이상이 좋습니다.
 
 #### 도커 컨테이너 생성
 ```
@@ -12,7 +13,7 @@ docker run \
   --hostname 192.168.1.234 \
   --env GITLAB_OMNIBUS_CONFIG="gitlab_rails['lfs_enabled'] = true; gitlab_rails['gitlab_shell_ssh_port'] = 222" \
   --publish 443:443 --publish 222:222 --publish 80:80 \
-  --memory 3000m \
+  --memory 3000M \
   --privileged \
   --name gitlab \
   --volume ~/gitlab/config:/etc/gitlab:Z \
