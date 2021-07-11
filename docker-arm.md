@@ -1,6 +1,10 @@
+### docker profile
+https://hub.docker.com/u/arm64v8/
+
 ### docker gitlab
 - Docker desktop 의 전체 메모리 크기를 확인해야 합니다. (기본값 2gb)
 - 이 이미지는 3gb 이상 메모리가 있어야 사용 가능한 속도가 납니다.
+
 #### 도커 컨테이너 생성
 ```
 docker run \
@@ -27,4 +31,20 @@ user.password = 'mypassword'
 user.password_confirmation = 'mypassword'
 user.send_only_admin_changed_your_password_notification!
 user.save!
+```
+
+
+### gitlab-runner
+apt로 설치 방법
+```
+sudo apt install gitlab-runner
+```
+
+
+Untested
+```
+docker run -d --name gitlab-runner --restart always \
+     -v gitlab-runner/config:/etc/gitlab-runner \
+     -v /var/run/docker.sock:/var/run/docker.sock \
+     gitlab/gitlab-runner:latest
 ```
