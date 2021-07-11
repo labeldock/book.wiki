@@ -1,7 +1,7 @@
 ### docker gitlab
 untested
 ```
-sudo docker run \
+docker run \
   --detach \
   --hostname localhost \
   --env GITLAB_OMNIBUS_CONFIG="gitlab_rails['lfs_enabled'] = true; gitlab_rails['gitlab_shell_ssh_port'] = 222" \
