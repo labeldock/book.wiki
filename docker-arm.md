@@ -32,7 +32,10 @@ docker run \
 #### admin 패스워드 변경
 어드민 메뉴는 admin으로 로그인 한 이후 좌상단 menu 드롭박스에 있습니다.
 ```
+docker exec -it gitlab-runner /bin/bash
+
 gitlab-rails console
+
 user = User.find_by_username 'root'
 user.password = 'mypassword'
 user.password_confirmation = 'mypassword'
