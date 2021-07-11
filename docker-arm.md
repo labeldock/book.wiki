@@ -32,7 +32,7 @@ docker run \
 #### admin 패스워드 변경
 어드민 메뉴는 admin으로 로그인 한 이후 좌상단 menu 드롭박스에 있습니다.
 ```
-docker exec -it gitlab-runner /bin/bash
+docker exec -it gitlab /bin/bash
 
 gitlab-rails console
 
