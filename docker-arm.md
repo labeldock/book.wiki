@@ -3,7 +3,8 @@ untested
 ```
 sudo docker run \
   --detach \
-  --hostname gitlab.link \
+  --hostname localhost \
+  # --restart always \
   --env GITLAB_OMNIBUS_CONFIG="gitlab_rails['lfs_enabled'] = true; gitlab_rails['gitlab_shell_ssh_port'] = 222" \
   --publish 443:443 --publish 80:80 --publish 222:222 \
   --privileged \
