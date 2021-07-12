@@ -62,14 +62,16 @@ docker run -d --name gitlab-runner --restart always \
 컨테이너를 gitlab에 연동
 ```
 docker exec -t gitlab-runner gitlab-runner register \
-  --locked false \
-  --run-untagged false \
-  --url http://192.168.1.234 \
+  --non-interactive \
+  --locked="false" \
+  --run-untagged="true" \
+  --access-level="not_protected" \
+  --url "http://192.168.1.234" \
   --registration-token GITLAB_REGISTRATION_TOKEN \
   --name runner-shared \
-  --tag-list "build,test,deploy,dind" \
+  --tag-list "docker,dind,build,test,deploy" \
   --executor docker \
-  --docker-image "busybox" \
+  --docker-image busybox \
   --docker-privileged
 ```
 
