@@ -49,13 +49,15 @@ user.save!
 
 ```
 docker volume create gitlab-runner-config
+docker volume create gitlab-runner-cache
 ```
 
 컨테이너 생성
 ```
-docker run -d --name gitlab-runner --restart always \
+docker run -d --name="gitlab-runner" --restart="always" \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v gitlab-runner-config:/etc/gitlab-runner \
+    -v gitlab-runner-cache:/tmp/cache \
     gitlab/gitlab-runner:latest
 ```
 
@@ -66,12 +68,13 @@ docker exec -t gitlab-runner gitlab-runner register \
   --locked="false" \
   --run-untagged="true" \
   --access-level="not_protected" \
-  --url "http://192.168.1.234" \
-  --registration-token GITLAB_REGISTRATION_TOKEN \
-  --name runner-shared \
-  --tag-list "docker,dind,build,test,deploy" \
-  --executor docker \
-  --docker-image busybox \
+  --url="http://192.168.1.234" \
+  --registration-token="GITLAB_REGISTRATION_TOKEN" \
+  --name="runner-shared" \
+  --tag-list="docker,dind,build,test,deploy" \
+  --executor="docker" \
+  --cache-dir="/tmp/cache" \
+  --docker-image="alpine" \
   --docker-privileged
 ```
 
