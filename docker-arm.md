@@ -59,10 +59,17 @@ docker run -d --name gitlab-runner --restart always \
     gitlab/gitlab-runner:latest
 ```
 
-컨테이너 접속
+컨테이너를 gitlab에 연동
 ```
-docker exec -it gitlab-runner /bin/bash
-gitlab-runner register
+docker exec -t gitlab-runner gitlab-runner register\
+  --non-interactive \
+  --url https://YOUR_gitlab.com/ \
+  --registration-token YOUR_REGISTRATION_TOKEN \
+  --name runner-name
+  --tag-list "build,test,deploy,dind" \
+  --executor docker \
+  --docker-image "docker:latest" \
+  --docker-privileged
 ```
 
 
