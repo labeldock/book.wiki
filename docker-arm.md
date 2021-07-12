@@ -63,12 +63,12 @@ docker run -d --name gitlab-runner --restart always \
 ```
 docker exec -t gitlab-runner gitlab-runner register\
   --non-interactive \
-  --url https://YOUR_gitlab.com/ \
-  --registration-token YOUR_REGISTRATION_TOKEN \
-  --name runner-name
+  --url http://192.168.1.234 \
+  --registration-token GITLAB_REGISTRATION_TOKEN \
+  --name runner-shared \
   --tag-list "build,test,deploy,dind" \
   --executor docker \
-  --docker-image "docker:latest" \
+  --docker-image "busybox" \
   --docker-privileged
 ```
 
