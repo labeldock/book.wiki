@@ -49,8 +49,9 @@ user.save!
 
 ```
 docker volume create gitlab-runner-config
-docker volume create gitlab-runner-cache
 ```
+
+(희망사항 docker volume create gitlab-runner-cache 를 만들어서 캐시관리를 하고싶다.)
 
 컨테이너 생성
 ```
@@ -73,11 +74,13 @@ docker exec -t gitlab-runner gitlab-runner register \
   --name="runner-shared" \
   --tag-list="docker,dind,build,test,deploy" \
   --executor="docker" \
-  --cache-dir="/tmp/cache" \
   --docker-image="alpine" \
   --docker-privileged
 ```
 
+```
+( --cache-dir="/tmp/cache" \ 가 캐시와 관련있는지 확인 )
+```
 
 ### gitlab-runner (라즈베리파이)
 apt로 설치 방법
