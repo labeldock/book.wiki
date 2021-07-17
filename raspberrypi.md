@@ -56,6 +56,7 @@ sudo systemctl start bluetooth
 ```
 
 ### 블루투스 잘안될때
+
 ```
 Failed to start Configure Bluetooth Modems connected by UART
 ```
@@ -64,3 +65,16 @@ Failed to start Configure Bluetooth Modems connected by UART
 ```
 sudo apt install raspberrypi-sys-mods
 ```
+
+
+### 잘안될때 2
+SAP 비활성화 (SIM Access Profile)
+```
+sudo mkdir /etc/systemd/system/bluetooth.service.d/
+vi /etc/systemd/system/bluetooth.service.d/01-disable-sap-plugin.conf
+```
+
+```
+
+```
+
