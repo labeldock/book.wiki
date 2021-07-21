@@ -7,6 +7,10 @@ https://hub.docker.com/u/arm64v8/
 - 100인 이상 사용시엔 4096M 이상이 좋습니다.
 
 #### 도커 컨테이너 생성
+> arm 버전은 yrzr/gitlab-ce-arm64v8 을 사용하였지만 잘 안되어 gitlab/gitlab-ce 로 변경해 봄
+
+
+
 볼륨컨테이너 생성
 ```
 docker volume create gitlab-config
@@ -25,7 +29,7 @@ docker run \
   --volume gitlab-config:/etc/gitlab:Z \
   --volume gitlab-data:/var/opt/gitlab:Z \
   --volume ~/gitlab/logs:/var/log/gitlab:Z \
-  yrzr/gitlab-ce-arm64v8:latest
+  gitlab/gitlab-ce
 
   # --restart always \
 ```
