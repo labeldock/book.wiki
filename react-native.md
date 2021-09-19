@@ -28,8 +28,25 @@ expo init my-project
 
 
 ## Android
+
+### Emulator
 - [Download](https://developer.android.com/studio) and install Android Studio 3.0+
 - Unzip it and move it to the Application directory
 - Select "Standard" for the "Install Type" inside the wizard
-- Preferences > Appearance & Behavior > System Settings > Android SDK
-- Click on the "SDK Tools" tab and make sure you have at least one version of the "Android SDK Build-Tools" installed
+- Add to .zshenv
+```
+export ANDROID_SDK=/Users/labeldock/Library/Android/sdk
+export PATH=/Users/labeldock/Library/Android/sdk/platform-tools:$PATH
+```
+
+### USB
+#### 개발자 모드 활성화
+- 환경설정 진입
+- 휴대전화 정보
+- 소프트웨어 정보
+- 빌드번호 연타
+
+### Enable usb debugging
+- 환경설정 진입
+- 개발자 옵션
+- USB 디버깅 활성
