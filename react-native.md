@@ -19,12 +19,13 @@ npm install --global expo-cli
 expo init my-project
 ```
 
-## XCODE
-- Download Xcode via appstore
+## Xcode
+- Download Xcode via [AppStore](https://apps.apple.com/en/app/xcode/id497799835?mt=12)
 - Run Xcode and `agree`
 - go to preferences
 - go to locations tab
 - select an Xcode version in the select labeled "Command Line Tools"
 
 
-
+## Android
+- [Download](https://developer.android.com/studio) and install Android Studio 3.0+
