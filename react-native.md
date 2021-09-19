@@ -20,7 +20,7 @@ expo init my-project
 ```
 
 ## Xcode
-- Download Xcode via [AppStore](https://apps.apple.com/en/app/xcode/id497799835?mt=12)
+- Download Xcode via [AppStore](https://apps.apple.com/us/app/xcode/id497799835?mt=12)
 - Run Xcode and `agree`
 - go to preferences
 - go to locations tab
