@@ -29,6 +29,7 @@ expo init my-project
 
 ## Android
 - [Download](https://developer.android.com/studio) and install Android Studio 3.0+
+- Unzip it and move it to the Application directory
 - Select "Standard" for the "Install Type" inside the wizard
 - Preferences > Appearance & Behavior > System Settings > Android SDK
 - Click on the "SDK Tools" tab and make sure you have at least one version of the "Android SDK Build-Tools" installed
