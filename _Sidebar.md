@@ -21,3 +21,4 @@
   - [Docker](docker)
   - [[hassio]]
   - [[raspberrypi]]
+  - [[bluetooth]]
