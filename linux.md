@@ -83,6 +83,10 @@ netstat -tulpn | grep LISTEN
 
 ## 포트가 외부에서 접속되지 않는다면 포트를 방화벽에 추가합니다.
 sudo firewall-cmd --zone=public --add-port=3310/tcp --permanent
+sudo firewall-cmd --remove-port=3310/tcp --permanent
+
+## 사용 가능한 포트 확인
+firewall-cmd --list-all
 
 ## 방화벽을 리로드합니다.
 sudo firewall-cmd --reload
