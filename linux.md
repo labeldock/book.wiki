@@ -33,6 +33,7 @@ passwd
 # -m 폴더 같이 생성 -g 그룹
 useradd -m [username] #-g [groupname]
 passwd {username}
+usermod -aG wheel username #wheel 맴버를 하여 sudo 권한을 준다
 userdel -r {username} # 폴더까지 지움
 su - [username]
 ```
