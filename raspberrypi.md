@@ -74,7 +74,18 @@ sudo mkdir /etc/systemd/system/bluetooth.service.d/
 vi /etc/systemd/system/bluetooth.service.d/01-disable-sap-plugin.conf
 ```
 
+### .local 잘안될때
+
+#### mdns.allow 파일 (Not tested)
+다음 명령어로 파일을 만든다
+```
+nano /etc/mdns.allow
 ```
 
+다음을 입력후 저장한다 (ctrl+o, ctrl+x)
 ```
+.local.
+.local
+```
+
 
